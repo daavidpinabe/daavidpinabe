@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/asir-banner.gif" width="100%" alt="Banner animado de David estudiante de ASIR">
+</p>
+
 # Hola, soy David 👋
 
 Estudiante de 1º del Grado Superior en **Administración de Sistemas Informáticos en Red (ASIR)**. Estoy empezando mi camino en el sector tecnológico y construyendo una base práctica mediante las prácticas de clase y proyectos propios.
